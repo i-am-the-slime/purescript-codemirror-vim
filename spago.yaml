@@ -1,0 +1,28 @@
+package:
+  name: codemirror-vim
+  description: CodeMirror 6 editors with vim and Markdown in React from PureScript
+  dependencies:
+    - effect: ">=4.0.0 <5.0.0"
+    - functions: ">=6.0.0 <7.0.0"
+    - newtype: ">=5.0.0 <6.0.0"
+    - prelude: ">=6.0.1 <7.0.0"
+    - react-basic: ">=17.0.0 <18.0.0"
+    - strings: ">=6.0.0 <7.0.0"
+    - web-dom: ">=6.0.0 <7.0.0"
+  test:
+    main: Test.Main
+    dependencies:
+      - aff
+      - refs
+      - spec
+      - spec-node
+      - web-html
+  publish:
+    version: 0.0.1
+    license: MIT
+    location:
+      githubOwner: i-am-the-slime
+      githubRepo: purescript-codemirror-vim
+workspace:
+  packageSet:
+    registry: 77.3.1
